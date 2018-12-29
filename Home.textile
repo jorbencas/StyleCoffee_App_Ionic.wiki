@@ -1,0 +1,4 @@
+Welcome to the StyleCoffee_App wiki!
+El principal proposito de esta aplicación es la de ofreces mediante una aplicación mobil, los mismos servicios que se ofrecen mediante la web de StyleCoffee.
+
+Esta aplicación mobil esta hecha con Ionic4, Angular 4 y Firebase(Temporalmente se esta utilizando esta base dedatos, aun que hen un futuro, no se descarta migrar los datos a SQLlite).
